@@ -26,3 +26,11 @@ dist-ssr
 # server secrets
 server/.env
 server/node_modules
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+server/.env
+server/node_modules/
+.vercel/
